@@ -14,4 +14,4 @@
 
 **d. Listar todos os arquivos com a extensão .java que possuem a sequência de caracteres main.**
 
-> grep main *.java
+> grep -ls main *.java
