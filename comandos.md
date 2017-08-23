@@ -15,3 +15,15 @@
 **d. Listar todos os arquivos com a extensão .java que possuem a sequência de caracteres main.**
 
 > grep -ls main *.java
+
+**(i) Qual a função do comando history;**
+> Lista os últimos comandos digitados no terminal 
+
+**(ii) Qual o utilitário empregado para exibir a documentação de determinado comando?**
+> O comando **man <comando>**
+
+**(iii) Qual a função do utilitário ou comando rsync?**
+> O rsync é um utilitário utilizado para transferência de arquivos, locais ou remotos.
+
+**(iv) Qual o comando para acompanhar as mudanças em um arquivo de texto, por exemplo, um arquivo de log?**
+> Um comando que pode ser utilizado para monitorar mudanças em um arquivo de log é o **tail -F <nome_arquivo>**.
