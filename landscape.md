@@ -29,37 +29,68 @@
 > ### Helm
 > É um gerenciador de pacotes para o Kukubernets.
 
+
+### d) crie na wiki de resposta uma entrada para cada tópico “maior”, ou seja, um para App Definition & Development, um para Orchestration & Management e assim por diante; 
+
+### (e) para cada um dos tópicos “maiores” (identificados no item acima), acrescente as subdivisões, quando houver, por exemplo, para o tópico “maior” Runtime, acrescente a subdivisão “Cloud-Native Storage”, “Container Runtime” e “Cloud-Native Network”; 
+
+### (f) para cada uma das subdivisões identificadas acima, ou tópico “maior” quando este não possuir subdivisão, identifique um produto/serviço que seria o que você selecionaria para um dado projeto que você tem em mente (crie em sua mente um projeto de desenvolvimento de software caso não já possua um);
+
+
 ## App Definition & Development
 * ### Database & Data Warehouse
+  * PostGresSQL
+  * Redis
 * ### Streaming
+  * Kafka
 * ### SCM
+  * Gitlab
 * ### Registry Services
+  * Google Registry
 * ### Application Definition
+  * Open API
 	
 ## Platforms
 * ### PaaS / Container Service
+  * Docker
 * ### Serveless / Event-based
+  * Firebase
 	
 ## Observability & Analysis
 * ### Monitoring
+  * Grafana
 * ### Logging
+  Elastic
 * ### Tracing
+  * Appdash
 	
 ## Orchestration & Management
 * ### Scheduling & Orchestration
+  * Kubernets
 * ### Coordination & Service Discovery
+  * Apache ZooKeeper
 * ### Service Management
+  * NGINX
 	
 ## Runtime 
 * ### Cloud-Native Storage
+  * Datera
 * ### Container Runtime
+  * Container D
 * ### Cloud-Native Network
+  * Cumulus
 	
 ## Provisioning
 * ### Bare Metal
+  * Foreman
 * ### Infr. Automation
+  * Helm 
 * ### Host Management / Tooling
+  * Puppet
 * ### CI / CD
+  * Jenkins
 * ### CI / CD Security
+  * Vault
 	
 ## Public Cloud 
+  * Google Cloud Platform
