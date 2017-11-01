@@ -11,3 +11,7 @@ Vulnerabilidade: 0
 Code Smells: 184
 
 Código duplicado: 1,4% do código, ou 61 blocos
+
+Classe com maior percentual de cobertura de teste (abaixo de 100%): src/main/java/org/sonar/java/bytecode/cfg/BytecodeCFGBuilder.java, apresentando 99,0% de cobertura
+
+
